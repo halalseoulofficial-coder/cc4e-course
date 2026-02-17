@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3: Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Space Grotesk', sans-serif;
+    background: #0A0A0A;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: #151515;
+    border: 1px solid #2A2A2A;
+    border-radius: 16px;
+    padding: 48px;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 0 80px rgba(200, 120, 50, 0.08);
+  }
+  .step {
+    font-size: 13px;
+    color: #C87832;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+    letter-spacing: -0.5px;
+  }
+  .subtitle {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 36px;
+  }
+  .question {
+    font-size: 18px;
+    font-weight: 500;
+    color: #DDD;
+    margin-bottom: 24px;
+  }
+  .option {
+    background: #1E1E1E;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 15px;
+    color: #AAA;
+  }
+  .option:hover {
+    border-color: #C87832;
+    color: #FFF;
+    background: #1A1510;
+    box-shadow: 0 0 20px rgba(200, 120, 50, 0.1);
+  }
+  .progress {
+    display: flex;
+    gap: 6px;
+    margin-top: 36px;
+  }
+  .bar {
+    flex: 1;
+    height: 3px;
+    background: #2A2A2A;
+    border-radius: 2px;
+  }
+  .bar.active { background: #C87832; }
+  .label {
+    text-align: center;
+    margin-top: 40px;
+    padding: 12px;
+    background: #1A1A1A;
+    border: 1px solid #2A2A2A;
+    border-radius: 8px;
+    font-weight: 700;
+    color: #666;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="step">Question 02 / 05</div>
+  <h1>What's Your Coffee Personality?</h1>
+  <p class="subtitle">Discover the brew that matches your soul</p>
+  <p class="question">Your ideal weekend morning looks like...</p>
+  <div class="option">Hiking a new trail before sunrise</div>
+  <div class="option">Curled up with a book and a blanket</div>
+  <div class="option">Brunch with friends at that new spot</div>
+  <div class="option">Sleeping in, then treating yourself</div>
+  <div class="progress">
+    <div class="bar active"></div>
+    <div class="bar active"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+  <div class="label">Style 3: Bold & Dramatic</div>
+</div>
+</body>
+</html>
